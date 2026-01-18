@@ -1,0 +1,47 @@
+{
+  "replace": true,
+  "type": "tetra:basic_module",
+  "slots": [
+    "cell/casing"
+  ],
+  "variants": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:gem/",
+        "tetra:bone/",
+        "tetra:metal/"
+      ],
+      "key": "cell_casing/",
+      "effects": {
+        "ae:bytes": -450
+      },
+      "extract": {
+        "primaryEffects": {
+          "ae:bytes": 150,
+          "ae:idle_drain": 2
+        },
+        "secondaryEffects": {
+          "ae:bytes": -20
+        },
+        "tertiaryEffects": {
+          "ae:bytes": -15
+        },
+        "integrity": 1.5,
+        "glyph": {
+          "textureLocation": "ae_tetra:textures/gui/glyphs.png",
+          "textureX": 8,
+          "textureY": 1
+        },
+        "availableTextures": [
+          "casing"
+        ],
+        "models": [
+          {
+            "location": "ae_tetra:item/modular/cell/"
+          }
+        ]
+      }
+    }
+  ]
+}

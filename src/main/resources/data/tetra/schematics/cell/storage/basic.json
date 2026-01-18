@@ -1,0 +1,30 @@
+{
+  "replace": true,
+  "slots": [
+    "cell/storage"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "minor",
+  "glyph": {
+    "textureLocation": "ae_tetra:textures/gui/glyphs.png",
+    "textureX": 0.5,
+    "textureY": 1
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:gem/",
+        "tetra:metal/",
+        "tetra:bone/",
+        "tetra:fabric/",
+        "tetra:fibre/",
+        "tetra:skin/",
+        "tetra:scale/"
+      ],
+      "countFactor": 3,
+      "moduleKey": "cell/storage/basic",
+      "moduleVariant": "cell_storage/"
+    }
+  ]
+}

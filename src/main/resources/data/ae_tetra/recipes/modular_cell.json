@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B"
+  ],
+  "key": {
+    "B": {
+      "item": "ae2:item_cell_housing"
+    }
+  },
+  "result": {
+    "item": "ae_tetra:modular_cell",
+    "nbt": "{ HideFlags: 1,\"cell/casing\" : \"cell/casing/basic\",  \"cell/casing/basic_material\": \"cell_casing/iron\",\"cell/storage\": \"cell/storage/basic\",  \"cell/storage/basic_material\": \"cell_storage/empty\"}"
+  }
+}

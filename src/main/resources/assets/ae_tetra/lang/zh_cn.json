@@ -1,0 +1,53 @@
+{
+  "tetra.slot.cell/core": "核心",
+  "tetra.slot.cell/casing": "外壳",
+  "tetra.slot.cell/storage": "存储元件",
+
+  "tetra.stats.ae:types": "类型存储",
+  "tetra.stats.ae:types.tooltip": "可以存储 %s 类型的物品",
+  "tetra.stats.ae:bytes": "字节存储",
+  "tetra.stats.ae:bytes.tooltip": "磁盘有 %s 的字节",
+  "tetra.stats.ae:idle_drain": "能量消耗",
+  "tetra.stats.ae:idle_drain.tooltip": "每tick消耗 %s AE",
+
+
+
+  "tetra/schematic/cell/casing/basic.description": "基础的磁盘外壳",
+  "tetra/schematic/cell/casing/basic.slot1": "外壳材料",
+  "tetra/schematic/cell/casing/basic.name": "磁盘外壳",
+  "tetra.module.cell/casing/basic.name": "磁盘外壳",
+  "tetra.module.cell/casing/basic.description": "磁盘外壳，增加存储容量",
+  "tetra.module.cell/casing/basic.item_name": "制磁盘",
+  "tetra.module.cell/casing/basic.prefix": "%s",
+  "tetra.module.cell/casing/basic.material_name": "%s 制磁盘外壳",
+
+  "tetra/schematic/cell/storage/basic.description": "制作存储核心，增加存储物品类型",
+  "tetra/schematic/cell/storage/basic.slot1": "核心材料",
+  "tetra/schematic/cell/storage/basic.name": "存储核心",
+  "tetra.module.cell/storage/basic.name": "存储核心",
+  "tetra.module.cell/storage/basic.description": "存储核心，增加类型存储",
+  "tetra.module.cell/storage/basic.material_name": "%s 存储核心",
+  "tetra.variant.cell_storage/empty": "空存储核心",
+
+
+  "tetra/schematic/cell/core/type.description": "存储更多类型的核心",
+  "tetra/schematic/cell/core/type.slot1": "核心材料",
+  "tetra/schematic/cell/core/type.name": "类型核心",
+  "tetra.module.cell/core/type.name": "类型核心",
+  "tetra.module.cell/core/type.description": "类型核心，增加额外的类型存储",
+  "tetra.module.cell/core/type.material_name": "%s 类型核心",
+
+  "tetra/schematic/cell/core/byte.description": "存储更多的物品",
+  "tetra/schematic/cell/core/byte.slot1": "核心材料",
+  "tetra/schematic/cell/core/byte.name": "字节核心",
+  "tetra.module.cell/core/byte.name": "字节核心",
+  "tetra.module.cell/core/byte.description": "字节核心，增加额外的字节存储更多物品",
+  "tetra.module.cell/core/byte.material_name": "%s 字节核心",
+
+  "tetra/schematic/cell/core/efficiency.description": "降低磁盘耗电量",
+  "tetra/schematic/cell/core/efficiency.slot1": "核心材料",
+  "tetra/schematic/cell/core/efficiency.name": "效能核心",
+  "tetra.module.cell/core/efficiency.name": "效能核心",
+  "tetra.module.cell/core/efficiency.description": "效能核心，降低磁盘的电力消耗",
+  "tetra.module.cell/core/efficiency.material_name": "%s 效能核心"
+}

@@ -1,0 +1,26 @@
+{
+  "replace": true,
+  "slots": [
+    "cell/casing"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "minor",
+  "glyph": {
+    "textureLocation": "ae_tetra:textures/gui/glyphs.png",
+    "textureX": 8,
+    "textureY": 1
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:gem/",
+        "tetra:metal/",
+        "tetra:bone/"
+      ],
+      "countFactor": 3,
+      "moduleKey": "cell/casing/basic",
+      "moduleVariant": "cell_casing/"
+    }
+  ]
+}

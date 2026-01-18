@@ -1,0 +1,50 @@
+{
+  "tetra.slot.cell/core": "Core",
+  "tetra.slot.cell/casing": "Casing",
+  "tetra.slot.cell/storage": "Storage Cell",
+
+  "tetra.stats.ae:types": "Type Storage",
+  "tetra.stats.ae:types.tooltip": "Can store %s types of items",
+  "tetra.stats.ae:bytes": "Byte Storage",
+  "tetra.stats.ae:bytes.tooltip": "Disk has %s bytes",
+  "tetra.stats.ae:idle_drain": "Energy Drain",
+  "tetra.stats.ae:idle_drain.tooltip": "Consumes %s AE per tick",
+
+  "tetra/schematic/cell/casing/basic.description": "Basic disk casing",
+  "tetra/schematic/cell/casing/basic.slot1": "Casing Material",
+  "tetra/schematic/cell/casing/basic.name": "Disk Casing",
+  "tetra.module.cell/casing/basic.name": "Disk Casing",
+  "tetra.module.cell/casing/basic.description": "Disk casing, increases storage capacity",
+  "tetra.module.cell/casing/basic.item_name": "Disk",
+  "tetra.module.cell/casing/basic.prefix": "%s",
+  "tetra.module.cell/casing/basic.material_name": "%s Disk Casing",
+
+  "tetra/schematic/cell/storage/basic.description": "Craft a storage core, increases item type storage",
+  "tetra/schematic/cell/storage/basic.slot1": "Core Material",
+  "tetra/schematic/cell/storage/basic.name": "Storage Core",
+  "tetra.module.cell/storage/basic.name": "Storage Core",
+  "tetra.module.cell/storage/basic.description": "Storage core, increases type storage",
+  "tetra.module.cell/storage/basic.material_name": "%s Storage Core",
+  "tetra.variant.cell_storage/empty": "Empty Storage Core",
+
+  "tetra/schematic/cell/core/type.description": "Core that stores more types",
+  "tetra/schematic/cell/core/type.slot1": "Core Material",
+  "tetra/schematic/cell/core/type.name": "Type Core",
+  "tetra.module.cell/core/type.name": "Type Core",
+  "tetra.module.cell/core/type.description": "Type core, increases additional type storage",
+  "tetra.module.cell/core/type.material_name": "%s Type Core",
+
+  "tetra/schematic/cell/core/byte.description": "Store more items",
+  "tetra/schematic/cell/core/byte.slot1": "Core Material",
+  "tetra/schematic/cell/core/byte.name": "Byte Core",
+  "tetra.module.cell/core/byte.name": "Byte Core",
+  "tetra.module.cell/core/byte.description": "Byte core, increases additional byte storage for more items",
+  "tetra.module.cell/core/byte.material_name": "%s Byte Core",
+
+  "tetra/schematic/cell/core/efficiency.description": "Reduces disk power consumption",
+  "tetra/schematic/cell/core/efficiency.slot1": "Core Material",
+  "tetra/schematic/cell/core/efficiency.name": "Efficiency Core",
+  "tetra.module.cell/core/efficiency.name": "Efficiency Core",
+  "tetra.module.cell/core/efficiency.description": "Efficiency core, reduces disk power consumption",
+  "tetra.module.cell/core/efficiency.material_name": "%s Efficiency Core"
+}

@@ -1,0 +1,41 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "cell/core"
+  ],
+  "variants": [
+    {
+      "materials": [
+        "tetra:gem/",
+        "tetra:fabric/",
+        "tetra:fibre/",
+        "tetra:scale/",
+        "tetra:wood/"
+      ],
+      "key": "cell_core_type/",
+      "integrity": 1,
+      "effects": {
+        "ae:types": 5
+      },
+      "extract": {
+        "primaryEffects": {
+          "ae:types": 6
+        },
+        "secondaryEffects": {
+          "ae:types": 9,
+          "ae:idle_drain": 3
+        },
+        "tertiaryEffects": {
+          "ae:types": 3
+        },
+        "integrity": -2,
+        "glyph": {
+          "textureLocation": "tetra:textures/gui/glyphs.png",
+          "textureX": 112,
+          "textureY": 48
+        }
+      }
+    }
+  ]
+}
