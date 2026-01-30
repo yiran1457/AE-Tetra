@@ -219,7 +219,7 @@ public class TetraModularCellItem extends ModularItem implements ICellWorkbenchI
 
     public double getIdleDrain(ItemStack i) {
         //每tick的耗电量 AE
-        return this.getEffectLevel(i, ItemEffects.IdleDrain) / 10d;
+        return Math.max(0, this.getEffectLevel(i, ItemEffects.IdleDrain) / 10d);
     }
 
     public boolean storableInStorageCell() {

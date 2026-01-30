@@ -1,16 +1,10 @@
-buildscript {
-    dependencies {
-        classpath files('modaccessor/ModAccessor-1.2.1.jar')
-    }
-}
-
 plugins {
     id 'idea'
-    id 'java-library'
+    //id 'java-library'
     id 'maven-publish'
-    id 'net.neoforged.moddev.legacyforge' version '2.0.91'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.139'
+    id "net.minecraftforge.accesstransformers" version "5.0.3"
 }
-apply plugin: 'dev.vfyjxf.modaccessor'
 tasks.named('wrapper', Wrapper).configure {
     // Define wrapper values here so as to not have to always do so when updating gradlew.properties.
     // Switching this to Wrapper.DistributionType.ALL will download the full gradle sources that comes with
@@ -49,7 +43,7 @@ legacyForge {
     }
 
     // This line is optional. Access Transformers are automatically detected
-    // accessTransformers = project.files('src/main/resources/META-INF/accesstransformer.cfg')
+    //accessTransformers = project.files('src/main/resources/META-INF/accesstransformer.cfg')
 
     // Default run configurations.
     // These can be tweaked, removed, or duplicated as needed.
@@ -132,13 +126,17 @@ repositories {
         url 'https://cursemaven.com'
     }
 }
+
 dependencies {
+    modImplementation("curse.maven:jei-238222:6600311")/*{
+        accessTransformers.configure(it) {
+            config = project.file('src/main/resources/META-INF/accesstransformer.cfg')
+        }
+    }*/
     compileOnly("org.jetbrains:annotations:24.1.0")
     //other
     //modImplementation("curse.maven:ibe-editor-256822:4994072")
-    modCompileOnly("curse.maven:jei-238222:6600311")
-    modLocalRuntime("curse.maven:jei-238222:6600311")
-    //modImplementation("curse.maven:modern-ui-352491:6199942")
+
 
     //tetra
     modImplementation("curse.maven:mutil-351914:6418901")
